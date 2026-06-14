@@ -11,6 +11,13 @@
 
 📫 Open to collaboration and learning opportunities
 
+## Current Focus
+🌱 Learning Data Structures & Algorithms
+
+🌐 Exploring Web Development
+
+🚀 Building beginner-friendly projects
+
 ## Skills
 - Python
 - Java
