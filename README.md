@@ -1,7 +1,7 @@
 # Hi, I'm Arup Roy 👋
 
 ## About Me
-💻 Aspiring Software Developer
+💻 Computer Science Student | Python & Java Enthusiast
 
 🌱 Currently learning Python, Java, and Web Development
 
